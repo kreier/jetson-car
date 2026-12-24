@@ -1,5 +1,7 @@
 # Autonomous car powered by Nvidia Jetson Nano
 
+![GitHub License](https://img.shields.io/github/license/kreier/jetson-car)
+
 This project was planned at AISVN at the end of 2019 to help with machine learning, object detection, inference, computer vision (OpenCV) and artificial intelligence. It uses the 128 CUDA cores of the Nvidia Jetson Nano. The base is a [1:18 model car](https://hshop.vn/products/khung-xe-robot-kim-loai-racing-car-1).
 
 ![Jetson and car](pic/2024_jetson_nano.jpg)
